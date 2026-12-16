@@ -1,0 +1,58 @@
+{
+  "repo": "top-twitch-streamers-metrics-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "twitchdata-update.parquet",
+      "rows": 1000,
+      "bytes": 37788,
+      "columns": [
+        {
+          "column": "Channel",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Watch time(Minutes)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Stream time(minutes)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Peak viewers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Average viewers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Followers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Followers gained",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Views gained",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Partnered",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Mature",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Language",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}

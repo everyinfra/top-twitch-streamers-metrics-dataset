@@ -68,7 +68,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Weekly Rolling Snapshots & Live API Extension
 
-We refresh this repository on a recurring schedule via GitHub Actions. If your pipeline needs real-time or custom-filtered records beyond the static release, run `scripts/fetch_latest.py` with an [EveryInfra API key](https://everyinfra.com/?ref=g3-gh-twitch-c&utm_source=github&utm_medium=dataset&utm_campaign=top-twitch-streamers-metrics-dataset) (Track live Twitch, YouTube, and TikTok streamer analytics across 121 platforms via EveryInfra.).
+We refresh this repository on a recurring schedule via GitHub Actions. If your pipeline needs real-time or custom-filtered records beyond the static release, run `scripts/fetch_latest.py` with an [EveryInfra API key](https://everyinfra.com/?ref=g3-gh-twitch-c&utm_source=github&utm_medium=dataset&utm_campaign=top-twitch-streamers-metrics-dataset) (Track live Twitch, YouTube, and TikTok streamer analytics across 156 platforms (1,595 APIs) via EveryInfra.).
 
 
 ---
